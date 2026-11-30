@@ -1,0 +1,12 @@
+numpy
+pandas
+matplotlib
+opencv-python
+scikit-image
+scikit-learn
+joblib
+tensorflow
+kaggle
+# opcionais, só para a demo com controle real do computador:
+# pyautogui
+# screen-brightness-control

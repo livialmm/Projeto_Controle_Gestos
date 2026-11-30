@@ -1,0 +1,19 @@
+# dataset (grande, não vai para o GitHub)
+leapgestrecog/
+*.zip
+
+# tokens e senhas: NUNCA versionar
+kaggle.json
+access_token
+.env
+
+# modelos treinados (opcional: remova estas linhas se quiser versionar)
+modelos/*.keras
+modelos/*.joblib
+
+# Python / Jupyter / VS Code
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.vscode/
+.DS_Store
