@@ -1,0 +1,4 @@
+modelo,acurácia (teste),ms por imagem
+HOG+Hu+SVM,0.776,10.0198
+HOG+Hu+Random Forest,0.7585,
+CNN,0.8245,2.219
