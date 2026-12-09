@@ -1,6 +1,6 @@
 # Controle Baseado em Gestos para Ações Simples no Computador
 
-Projeto da disciplina de **Processamento de Sinais (Processamento de Imagens)**.
+Projeto da disciplina de **Processamento de Sinais II**.
 Classifica gestos de mão em imagens e os mapeia para ações do computador (volume, brilho, mudo).
 
 ## Resumo do método
@@ -30,9 +30,9 @@ Preencha após rodar:
 
 | Modelo | Acurácia (teste) |
 |---|---|
-| HOG + Hu + SVM | _a preencher_ |
-| HOG + Hu + Random Forest | _a preencher_ |
-| CNN | _a preencher_ |
+| HOG + Hu + SVM | 77,60% |
+| HOG + Hu + Random Forest | 75,85% |
+| CNN | 82,45% |
 
 ## Limitações
 As imagens são infravermelhas, com fundo escuro; em webcam comum o desempenho cai por diferença de domínio.
